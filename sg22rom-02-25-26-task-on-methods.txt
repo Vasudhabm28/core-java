@@ -1,0 +1,51 @@
+Declare below classes and in each class  having different properties 
+
+   
+     Camera  -- 10 properties
+      createCamera(10 parameters)
+     getCameraDetails
+
+   PsFive
+
+   Playstore
+   createApp(7- 9 parameters)
+   getAppDetails()
+   
+   Movie
+    6- 7 properties
+	 createMovie(6- 7 parameters)
+	 
+	 Girias
+	 10 properties
+	 createWashingMachine(10 parameters)
+	 
+	 
+	 Food
+	 5 properties
+	 
+	 Forever24{
+	 12 properties
+	    createCloth(12 parameters)
+		getCloth()
+		
+		
+		Elevator
+		7 properties/ ref
+		createElevator(7 parameters)
+		
+		Lg
+		10 properties
+		createrefrigerator(10 parameters)
+       getRefrigeratorDetails
+		
+		PharmaceuticalCompany (any name of your own)
+        7-9 properties
+		createMedicine(7-9 parameters)
+		getMedicine
+		
+	 }
+
+Create a method to  validate each parameter value and init it to the static properties and return boolean from that method
+
+Create another method to fetch the details of the same(static properties).
+
